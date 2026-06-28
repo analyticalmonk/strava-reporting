@@ -1,0 +1,10 @@
+.env
+cache/
+report.html
+infographic.html
+infographic_*.png
+_raw.png
+__pycache__/
+*.pyc
+.venv/
+venv/
