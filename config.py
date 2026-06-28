@@ -13,21 +13,21 @@ YEAR = START_DATE.year
 HEADLINE = f"How I trained<br>in {YEAR}, so&nbsp;far."
 SUBTITLE = "Consistency over perfection.<br>Half a year of training, one session at a time."
 TAGLINE = ("Built on running and strength. Mobility to keep it all moving.<br>"
-           "Fueled by protein, smoothies and existential dread.")
+           "Fueled by good food and steady habits.")
 PAGE_TITLE = f"How I trained in {YEAR}"
 
 # Curated race milestones. Strava's summary feed has no description field, so
 # race names / "first" milestones are listed by hand. `highlight: True` features
 # the race in the poster. Leave this list empty if you have no races to call out.
 RACES = [
-    {"label": "First half marathon", "name": "Tuffman HM", "when": "Feb",
-     "detail": "21.3 km", "highlight": True},
-    {"label": "Road 10K", "name": "LSG 10k", "when": "Mar",
-     "detail": "10.2 km", "highlight": False},
-    {"label": "Road 10K", "name": "Spirit Run", "when": "Apr",
-     "detail": "10.3 km", "highlight": False},
-    {"label": "First trail race", "name": "BMF 12.5K", "when": "Jun",
-     "detail": "12.5 km trail", "highlight": True},
+    {"label": "First half marathon", "name": "Spring Half", "when": "Feb",
+     "detail": "21.1 km", "highlight": True},
+    {"label": "Road 10K", "name": "City 10K", "when": "Mar",
+     "detail": "10 km", "highlight": False},
+    {"label": "Road 10K", "name": "River Run", "when": "Apr",
+     "detail": "10 km", "highlight": False},
+    {"label": "First trail race", "name": "Forest Trail", "when": "Jun",
+     "detail": "12 km trail", "highlight": True},
 ]
 
 # Workout titles to exclude from strength/mobility counts (matched as substrings,
